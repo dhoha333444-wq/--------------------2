@@ -1,0 +1,131 @@
+{
+  "title": "الدرس الأول · التصميم التعليمي",
+  "videoSrc": "video/lesson.mp4",
+  "timingStatus": "مقاس من ملفات المشاهد والتعليق الصوتي النهائية",
+  "fps": 24,
+  "width": 1280,
+  "height": 720,
+  "duration": 327.798,
+  "durationSeconds": 327.798,
+  "scenes": [
+    {
+      "id": 1,
+      "scene": 1,
+      "title": "من الفكرة إلى التصميم",
+      "start": 0.0,
+      "end": 17.583,
+      "duration": 17.583,
+      "narration": 16.32
+    },
+    {
+      "id": 2,
+      "scene": 2,
+      "title": "مفهوم التصميم التعليمي",
+      "start": 17.583,
+      "end": 53.875,
+      "duration": 36.292,
+      "narration": 35.04
+    },
+    {
+      "id": 3,
+      "scene": 3,
+      "title": "أهمية التصميم التعليمي",
+      "start": 53.875,
+      "end": 85.925,
+      "duration": 32.05,
+      "narration": 30.8
+    },
+    {
+      "id": 4,
+      "scene": 4,
+      "title": "الخطوات التسع للتصميم التعليمي",
+      "start": 85.925,
+      "end": 132.815,
+      "duration": 46.89,
+      "narration": 45.64
+    },
+    {
+      "id": 5,
+      "scene": 5,
+      "title": "نماذج التصميم التعليمي",
+      "start": 132.815,
+      "end": 167.523,
+      "duration": 34.708,
+      "narration": 33.44
+    },
+    {
+      "id": 6,
+      "scene": 6,
+      "title": "نموذج ADDIE",
+      "start": 167.523,
+      "end": 189.898,
+      "duration": 22.375,
+      "narration": 21.12
+    },
+    {
+      "id": 7,
+      "scene": 7,
+      "title": "التحليل والتصميم",
+      "start": 189.898,
+      "end": 234.948,
+      "duration": 45.05,
+      "narration": 43.8
+    },
+    {
+      "id": 8,
+      "scene": 8,
+      "title": "التطوير والتنفيذ",
+      "start": 234.948,
+      "end": 266.798,
+      "duration": 31.85,
+      "narration": 30.6
+    },
+    {
+      "id": 9,
+      "scene": 9,
+      "title": "التقويم",
+      "start": 266.798,
+      "end": 298.215,
+      "duration": 31.417,
+      "narration": 30.16
+    },
+    {
+      "id": 10,
+      "scene": 10,
+      "title": "الخلاصة والتحدي",
+      "start": 298.215,
+      "end": 327.798,
+      "duration": 29.583,
+      "narration": 28.32
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "checkpoint-3",
+      "questionId": "checkpoint-3",
+      "time": 85.925,
+      "segmentStart": 53.875,
+      "rewindTo": 53.875,
+      "scene": 3,
+      "afterScene": 3
+    },
+    {
+      "id": "checkpoint-4",
+      "questionId": "checkpoint-4",
+      "time": 132.815,
+      "segmentStart": 85.925,
+      "rewindTo": 85.925,
+      "scene": 4,
+      "afterScene": 4
+    },
+    {
+      "id": "checkpoint-8",
+      "questionId": "checkpoint-8",
+      "time": 266.798,
+      "segmentStart": 234.948,
+      "rewindTo": 234.948,
+      "scene": 8,
+      "afterScene": 8
+    }
+  ]
+}

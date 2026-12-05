@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=1280, initial-scale=1">
+<title>عينة الهوية — استوديو التصميم التعليمي</title>
+<style>
+@font-face{font-family:NotoArabic;src:url('../assets/fonts/NotoSansArabic-Regular.ttf')}@font-face{font-family:NotoArabic;src:url('../assets/fonts/NotoSansArabic-Bold.ttf');font-weight:700}
+*{box-sizing:border-box}html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#080c21;color:#f8f7ff;font-family:NotoArabic,Arial,sans-serif}#stage{position:relative;width:1280px;height:720px;overflow:hidden;background:radial-gradient(ellipse at 49% 53%,#202452 0,#131832 39%,#090d20 78%)}
+.aurora{position:absolute;inset:-180px;background:radial-gradient(ellipse at 24% 40%,rgba(120,54,205,.26),transparent 36%),radial-gradient(ellipse at 79% 58%,rgba(16,203,190,.15),transparent 34%);filter:blur(24px)}
+.stars{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(230,231,255,.68) 1px,transparent 1.4px),radial-gradient(circle,rgba(37,217,205,.36) 1px,transparent 1.4px);background-size:127px 121px,173px 149px;background-position:10px 24px,55px 48px;opacity:.26}
+.floor{position:absolute;left:-240px;right:-240px;bottom:-410px;height:720px;transform:perspective(650px) rotateX(60deg) rotateZ(-2deg);transform-origin:center top;background:linear-gradient(180deg,rgba(16,30,66,.16),rgba(12,21,48,.92)),repeating-linear-gradient(0deg,rgba(50,196,199,.12) 0 1px,transparent 1px 58px),repeating-linear-gradient(90deg,rgba(50,196,199,.12) 0 1px,transparent 1px 58px);border-top:1px solid rgba(77,223,220,.23);mask-image:linear-gradient(180deg,transparent 0,black 18%,black 82%,transparent 100%)}
+.brand{position:absolute;top:33px;right:56px;display:flex;align-items:center;gap:13px;color:#b6c6f1;font-size:19px;letter-spacing:.1px}.brand-mark{width:18px;height:18px;border:2px solid #5ee3dc;transform:rotate(45deg);box-shadow:0 0 15px #52dacf;border-radius:4px}.badge{position:absolute;top:38px;left:58px;color:#a7afd4;font-size:14px;border:1px solid rgba(159,171,224,.25);padding:7px 13px;border-radius:24px;background:rgba(20,28,59,.55)}
+.halo{position:absolute;left:50%;top:337px;width:670px;height:300px;transform:translate(-50%,-50%) rotateX(67deg) rotateZ(-11deg);border:1px solid rgba(61,223,217,.24);border-radius:50%;box-shadow:0 0 38px rgba(34,200,203,.08),inset 0 0 36px rgba(96,73,212,.12)}.halo:before,.halo:after{content:"";position:absolute;inset:28px 70px;border:1px solid rgba(131,95,231,.24);border-radius:50%}.halo:after{inset:58px 150px;border-color:rgba(247,150,76,.28)}
+.platform{position:absolute;left:50%;top:379px;width:510px;height:280px;transform:translate(-50%,-50%) rotateX(59deg) rotateZ(-24deg);transform-style:preserve-3d;background:linear-gradient(135deg,rgba(35,52,101,.78),rgba(23,30,75,.90));border:1px solid rgba(100,176,228,.42);border-radius:20px;box-shadow:0 26px 0 #121a43,0 28px 0 rgba(65,72,151,.55),0 52px 55px rgba(0,0,0,.48),inset 0 1px rgba(255,255,255,.18)}
+.platform:before{content:"";position:absolute;inset:18px;border:1px solid rgba(83,213,217,.24);border-radius:14px;background:linear-gradient(45deg,transparent 49.7%,rgba(92,161,223,.13) 50%,transparent 50.3%),linear-gradient(-45deg,transparent 49.7%,rgba(92,161,223,.11) 50%,transparent 50.3%);background-size:66px 66px}
+.core{position:absolute;left:50%;top:330px;width:168px;height:168px;transform:translate(-50%,-50%);z-index:9;opacity:0;filter:drop-shadow(0 0 30px rgba(255,154,88,.44))}
+.orb{position:absolute;inset:15px;border-radius:50%;background:radial-gradient(circle at 36% 28%,#fff4d4 0,#ffc078 14%,#f68055 37%,#a7467d 70%,#3e337d 100%);box-shadow:inset -17px -20px 32px rgba(22,20,60,.65),inset 10px 8px 18px rgba(255,255,255,.45),0 0 22px rgba(252,155,90,.76)}
+.orb:before,.orb:after{content:"";position:absolute;inset:-17px -28px;border:2px solid rgba(255,183,113,.72);border-radius:50%;transform:rotateX(68deg) rotateZ(-18deg);box-shadow:0 0 18px rgba(255,156,94,.38)}.orb:after{inset:-29px -44px;border-color:rgba(93,230,220,.53);transform:rotateX(67deg) rotateZ(19deg)}
+.core-label{position:absolute;top:68px;left:-70px;width:310px;text-align:center;font-weight:700;font-size:25px;text-shadow:0 2px 12px rgba(5,8,26,.9);z-index:2}
+.module{position:absolute;z-index:7;width:198px;height:110px;opacity:0;transform-style:preserve-3d;filter:drop-shadow(0 12px 14px rgba(0,0,0,.3))}
+.module .face{position:absolute;inset:0;border-radius:15px;background:linear-gradient(135deg,rgba(34,48,94,.96),rgba(22,31,70,.97));border:1px solid rgba(110,228,225,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;box-shadow:inset 0 1px rgba(255,255,255,.22),0 0 20px rgba(53,209,203,.15);backdrop-filter:blur(3px)}
+.module:before{content:"";position:absolute;inset:7px -9px -7px 9px;border-radius:15px;background:linear-gradient(135deg,#29336c,#171e51);transform:translateZ(-16px);border:1px solid rgba(125,130,219,.32)}
+.module:after{content:"";position:absolute;left:9px;right:-9px;bottom:-11px;height:14px;transform:skewX(-42deg);transform-origin:top;background:linear-gradient(90deg,#202a62,#10183d);border-radius:0 0 7px 7px;opacity:.9}
+.module .icon{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:16px;font-weight:700;margin-bottom:2px;box-shadow:0 0 15px currentColor}.module b{font-size:22px;line-height:1.22}.module small{font-size:12px;color:#bbc6e8;letter-spacing:.2px}
+#goal{left:267px;top:218px}#goal .icon{color:#ffc27c;background:rgba(255,161,91,.15);border:1px solid #ffb66e}
+#content{right:251px;top:215px}#content .icon{color:#64e4dc;background:rgba(43,223,209,.12);border:1px solid #58d5ce}
+#activity{left:281px;top:408px}#activity .icon{color:#bda3ff;background:rgba(161,117,242,.16);border:1px solid #b39aff}
+#material{right:265px;top:406px}#material .icon{color:#f0a1e5;background:rgba(228,119,207,.13);border:1px solid #e395d7}
+.links{position:absolute;inset:0;width:1280px;height:720px;z-index:5;pointer-events:none}.link{fill:none;stroke:#55ddd5;stroke-width:2.5;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(68,234,218,.85));stroke-dasharray:260;stroke-dashoffset:260;opacity:.82}
+.tagline{position:absolute;bottom:77px;left:0;width:100%;text-align:center;font-size:33px;font-weight:700;opacity:0;transform:translateY(18px);text-shadow:0 3px 22px rgba(0,0,0,.7);z-index:12}.tagline strong{color:#ffbd78;font-weight:700}.tagline .underline{position:absolute;bottom:-11px;left:calc(50% - 178px);width:356px;height:2px;background:linear-gradient(90deg,transparent,#57ded6,transparent);box-shadow:0 0 14px rgba(68,222,215,.7)}
+.bottom-note{position:absolute;bottom:25px;left:0;width:100%;text-align:center;color:#808db9;font-size:13px;letter-spacing:.6px;opacity:0}
+.progress{position:absolute;bottom:0;right:0;height:3px;width:100%;background:rgba(255,255,255,.08);z-index:20}.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#f58f5c,#56e2db,#aa80ff);box-shadow:0 0 10px #4adbd4}
+.spark{position:absolute;left:50%;top:50%;width:5px;height:5px;background:#b7fff7;border-radius:50%;box-shadow:0 0 14px #66fff0;opacity:0}
+#stage.ready .module{transition:filter .2s ease}
+</style>
+</head>
+<body><main id="stage">
+<div class="aurora"></div><div class="stars"></div><div class="floor"></div><div class="halo"></div>
+<div class="brand"><i class="brand-mark"></i><span>استوديو التصميم التعليمي الذكي</span></div><div class="badge">عينة الهوية البصرية · ٠١</div>
+<div class="platform"></div>
+<svg class="links" viewBox="0 0 1280 720" aria-hidden="true"><path id="l1" class="link" d="M640 336 C560 285 473 274 362 271"/><path id="l2" class="link" d="M640 336 C721 285 815 270 919 272"/><path id="l3" class="link" d="M640 349 C556 393 474 443 376 459"/><path id="l4" class="link" d="M640 349 C723 400 819 444 908 457"/></svg>
+<div class="core" id="core"><div class="orb"></div><div class="core-label" id="coreLabel">فكرة تعليمية</div></div>
+<div class="module" id="goal"><div class="face"><span class="icon">◉</span><b>الهدف</b><small>وجهة التعلم</small></div></div>
+<div class="module" id="content"><div class="face"><span class="icon">▧</span><b>المحتوى</b><small>تنظيم المعرفة</small></div></div>
+<div class="module" id="activity"><div class="face"><span class="icon">✦</span><b>النشاط</b><small>مسار التعلّم</small></div></div>
+<div class="module" id="material"><div class="face"><span class="icon">▣</span><b>المادة</b><small>وسيط تعليمي</small></div></div>
+<div class="tagline" id="tagline">من فكرة إلى <strong>تجربة تعليمية منظمة</strong><i class="underline"></i></div>
+<div class="bottom-note" id="bottomNote">تخطيطٌ منهجيٌّ يربطُ الهدفَ بالمحتوى والأنشطة والمواد</div><div class="progress"><i id="bar"></i></div>
+</main>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const smooth=(a,b,t)=>{const q=clamp((t-a)/(b-a));return q*q*(3-2*q)};
+const lerp=(a,b,p)=>a+(b-a)*p;
+window.renderAt=function(t,duration){
+ const total=duration||19;
+ const intro=smooth(.45,1.75,t);
+ const core=document.getElementById('core');const pulse=1+Math.sin(t*2.8)*.025*intro;core.style.opacity=intro;core.style.transform=`translate(-50%,-50%) scale(${lerp(.42,1,intro)*pulse}) translateY(${lerp(38,0,intro)}px)`;
+ core.style.filter=`drop-shadow(0 0 ${lerp(8,31,intro)}px rgba(255,154,88,.48))`;
+ const cards=[['goal',10.6,11.5,-1],['content',12.3,13.2,1],['activity',14.3,15.2,-1],['material',16.0,16.9,1]];
+ for(const [id,a,b,dir] of cards){const p=smooth(a,b,t);const el=document.getElementById(id);const float=Math.sin((t-a)*2.6)*3*p;el.style.opacity=p;el.style.transform=`translate3d(${dir*(1-p)*35}px,${(1-p)*22-float}px,${p*18}px) rotateX(${lerp(14,5,p)}deg) rotateY(${lerp(-18,-10,p)}deg) scale(${lerp(.78,1,p)})`;}
+ const lineStarts=[10.7,12.4,14.4,16.1];['l1','l2','l3','l4'].forEach((id,i)=>{const p=smooth(lineStarts[i],lineStarts[i]+.9,t);const e=document.getElementById(id);e.style.strokeDashoffset=260*(1-p);e.style.opacity=.82*p;});
+ const turn=smooth(0,10.5,t);document.querySelector('.halo').style.transform=`translate(-50%,-50%) rotateX(67deg) rotateZ(${-13+turn*9+Math.sin(t*.42)*2}deg) scale(${1+.035*Math.sin(t*1.4)*turn})`;
+ const platform=document.querySelector('.platform');platform.style.transform=`translate(-50%,-50%) rotateX(${59-turn*2}deg) rotateZ(${-24+turn*3}deg) scale(${1+turn*.025})`;
+ document.getElementById('coreLabel').textContent=t<8.6?'فكرة تعليمية':'نواة التصميم';
+ const title=smooth(16.7,17.8,t);const tagline=document.getElementById('tagline');tagline.style.opacity=title;tagline.style.transform=`translateY(${18*(1-title)}px)`;
+ const note=smooth(17.1,17.9,t);document.getElementById('bottomNote').style.opacity=note;
+ const bar=clamp(t/total);document.getElementById('bar').style.width=(bar*100)+'%';
+ document.getElementById('stage').classList.add('ready');
+};
+window.renderAt(0,19);
+</script>
+</body></html>
